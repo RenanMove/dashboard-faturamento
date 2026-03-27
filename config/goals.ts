@@ -18,14 +18,14 @@ import type { GoalsConfig } from "@/types";
  */
 export const GOALS: GoalsConfig = {
   // Meta total da empresa no mês
-  empresa: 500000,
+  empresa: 283668.94,
 
   // Metas individuais por vendedor
   vendedores: {
-  "Danielle Gusmão": 180000,
-  "Letícia Cani Quintino": 120000,
-  "Aline Kolombesky": 120000,
-  "Felipe Chiarelli": 90000,
+  "Danielle Gusmão": 111883.34,
+  "Letícia Cani Quintino": 20000,
+  "Aline Kolombesky": 119149.35,
+  "Felipe Chiarelli": 32656.25,
     // Adicione outros vendedores aqui
   },
 };
