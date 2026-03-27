@@ -175,7 +175,7 @@ export function calcVendedoresKPIs(
   }
 
   const result: VendedorKPIs[] = [];
-  for (const [nome, faturamento] of faturamentoPorVendedor.entries()) {
+  for (const [nome, faturamento] of Array.from(faturamentoPorVendedor.entries())) {
     if (nome === "Sem Vendedor") continue;
 
     // Busca meta case-insensitive
